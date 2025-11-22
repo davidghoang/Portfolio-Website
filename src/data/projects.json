@@ -1,0 +1,39 @@
+[
+    {
+        "title": "Slack Automation Bot",
+        "imageSrc": "projects/project.png",
+        "description": "This is a Slack bot that automates workflows using Slack Web APIs",
+        "skills": [
+            "Go"
+        ],
+        "source": "https://www.github.com"
+    },
+    {
+        "title": "Live Verified Facial Recognition Attendance App",
+        "imageSrc": "projects/project.png",
+        "description": "This app allows the automated attendance logging using the participant's webcams.",
+        "skills": [
+            "Python",
+            "OpenCV"
+        ],
+        "source": "https://www.github.com"
+    },
+    {
+        "title": "Premier League Match Outcome Predictor",
+        "imageSrc": "projects/project.png",
+        "description": "This app predicts the Premier League match outcomes.",
+        "skills": [
+            "Python"
+        ],
+        "source": "https://www.github.com"
+    },
+    {
+        "title": "BNART Autonomous Traffic Routing System",
+        "imageSrc": "projects/project.png",
+        "description": "An app that simulates traffic routing for autonomous vehicles.",
+        "skills": [
+            "Python"
+        ],
+        "source": "https://www.github.com"
+    }
+]

@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Python",
+        "imageSrc": "skills/python.png"
+    },
+    {
+        "title": "Go",
+        "imageSrc": "skills/go.png"
+    },
+    {
+        "title": "Java",
+        "imageSrc": "skills/java.png"
+    },
+    {
+        "title": "C",
+        "imageSrc": "skills/c.png"
+    },
+    {
+        "title": "Assembly",
+        "imageSrc": "skills/assembly.png"
+    },
+    {
+        "title": "VBA",
+        "imageSrc": "skills/vba.png"
+    },
+    {
+        "title": "SQL",
+        "imageSrc": "skills/sql.png"
+    },
+    {
+        "title": "React",
+        "imageSrc": "skills/react.png"
+    },
+    {
+        "title": "OpenCV",
+        "imageSrc": "skills/opencv.png"
+    },
+    {
+        "title": "Django",
+        "imageSrc": "skills/django.png"
+    }
+]

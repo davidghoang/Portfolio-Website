@@ -1,0 +1,24 @@
+[
+    {
+        "role": "Director of Events",
+        "organisation": "UX Laurier",
+        "startDate": "Sept, 2023",
+        "endDate": "June, 2024",
+        "experiences": [
+            "Spearheaded designathons/workshops attracting 300+ attendees using targeted campaigns and the lu.ma platform.",
+            "Led communications across 7 portfolios with a team of 25, improving coordination and execution via Slack and regular meetings."
+        ],
+        "imageSrc": "history/uxl.png"
+    },
+    {
+        "role": "Designathon Tech Support",
+        "organisation": "CTRL + Y",
+        "startDate": "Sept, 2023",
+        "endDate": "October 2023",
+        "experiences": [
+            "Managed technical logitistcs ensuring flawless operation and 100% uptime through proactive monitoring.",
+            "Reduced response times through a new ticketing workflow and Discord-based support channels."
+        ],
+        "imageSrc": "history/ctrly.png"
+    }
+]
