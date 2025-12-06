@@ -9,7 +9,7 @@ export const Hero = () => {
       <div className={styles.content}>
         <h1 className={styles.title}>Hi, I'm David</h1>
         <p className={styles.description}>
-          I'm a Computer Science student in my 5th year at Wilfrid Laurier University. I specialize in backend development, machine learning, and automation.  Reach out if you'd like to learn more!
+          I'm a Computer Science student in my 5th year at Wilfrid Laurier University. I specialize in full-stack development, machine learning, and automation.  Reach out if you'd like to learn more!
         </p>
         <a href="mailto:myemail@email.com" className={styles.contactBtn}>
           Contact Me
